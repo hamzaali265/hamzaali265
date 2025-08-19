@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Hamza Ali!</h1>
-<h3 align="center">I'm a Software Engineer with 2+ years of experience in building scalable mobile, web, and backend applications. I specialize in Flutter, React, Node.js, and Firebase, focusing on performance, security, and clean architecture.</h3>
+<h3 align="center">I'm a Software Engineer with 3+ years of experience in building scalable mobile, web, and backend applications. I specialize in Flutter, React, Node.js, and Firebase, focusing on performance, security, and clean architecture.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=hamzaali265&label=Profile%20views&color=0e75b6&style=flat" alt="hamzaali265" /> </p>
 
