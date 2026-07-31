@@ -1,28 +1,58 @@
-<h1 align="center">Hi 👋, I'm Hamza Ali!</h1>
-<h3 align="center">I'm a Software Engineer with 3+ years of experience in building scalable mobile, web, and backend applications. I specialize in Flutter, React, Node.js, and Firebase, focusing on performance, security, and clean architecture.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hamzaali265&label=Profile%20views&color=0e75b6&style=flat" alt="hamzaali265" /> </p>
-
-- 🌱 I’m currently learning **Web technologies – React, Tailwind CSS, and Node.js Advanced Node.js & Express.js for backend development Microservices & distributed systems Performance optimization in Flutter & React**
-
-- 👯 I’m looking to collaborate on **Open-source Flutter and React projects Backend development using Node.js & Firebase Innovative mobile and web applications**
-
-- 🤝 I’m looking for help with **Scaling Firebase apps efficiently Optimizing backend APIs for high performance**
-
-- 💬 Ask me about **Flutter app architecture & state management Building secure APIs with Node.js & Firebase Cloud Functions & task scheduling in Firebase**
-
-- ⚡ Fun fact **I started as a Flutter developer, but now I enjoy working on full-stack projects 🚀 I love experimenting with new technologies and automating things**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hamzaali265" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hamzaali265" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=30&duration=3000&pause=1000&color=02569B&center=true&vCenter=true&width=850&lines=Hi+there,+I'm+Hamza+Ali!+%F0%9F%91%8B;Building+pixel-perfect+Flutter+apps;Mobile+%26+Web+Enthusiast;Turning+coffee+into+code+%E2%98%95" alt="Typing SVG" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hamzaali265&label=Profile%20views&color=02569B&style=flat" alt="hamzaali265" />
+  <a href="https://linkedin.com/in/hamzaali265" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hamzaali265&show_icons=true&locale=en&layout=compact" alt="hamzaali265" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hamzaali265&show_icons=true&locale=en" alt="hamzaali265" /></p>
+## 👨‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hamzaali265&" alt="hamzaali265" /></p>
+**Turning coffee into pixel-perfect Flutter apps! ☕📱**
+
+I'm a passionate **Flutter Engineer** who loves crafting beautiful, smooth, and highly performant mobile experiences. While Flutter and Dart are my superpowers, I also enjoy dabbling in backend and full-stack development when the project calls for it. 
+
+- 🌱 **Currently obsessed with:** Advanced Flutter animations, clean architecture, and building scalable mobile apps.
+- 👯 **Looking to collaborate on:** Open-source Flutter tools, innovative mobile apps, and awesome UI/UX challenges.
+- 💬 **Ask me about:** Flutter state management, custom UI components, and mobile performance optimization.
+- ⚡ **Fun fact:** I can spend hours tweaking a single animation curve just to make it feel *right*. 🚀
+
+---
+
+## 🛠️ My Tech Arsenal
+
+### 🥇 Primary Expertise
+<p align="left">
+  <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+</p>
+
+### 🔧 Backend & Other Technologies
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
+  <img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
+  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=hamzaali265&show_icons=true&locale=en&theme=transparent&hide_border=true&title_color=02569B&icon_color=02569B" alt="hamzaali265's GitHub stats" height="192"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=hamzaali265&show_icons=true&locale=en&layout=compact&theme=transparent&hide_border=true&title_color=02569B" alt="Top Languages" height="192"/>
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hamzaali265&theme=transparent&hide_border=true&title_color=02569B&ring=02569B&currStreakLabel=02569B" alt="GitHub Streak" />
+</div>
