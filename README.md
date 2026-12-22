@@ -30,14 +30,14 @@
 
 ## Production systems
 
-| System | Engineering scope | Scale |
-| :--- | :--- | :--- |
-| **[Krush](https://www.krushdating.co/)** | Real-time matching and chat over secure sockets | `4.4★ · 2,148 ratings` |
-| **[Ignite](https://ignitetournaments.com/)** | Tournament platform with cash prizes in 70+ currencies | `100K+ installs` |
-| **[Eatn](https://eatn.app/)** | Three-sided marketplace: diner, kitchen and rider clients | `iOS · Android · web` |
-| **[Funs.AI](https://funs.ai/)** | Social platform with AI chat and Web3 token rewards | `iOS · Android` |
-| **[Next Matchup](https://nextmatchup.com/)** | Matching and event platform for in-person meetups | `33 cities` |
-| **[DIY Date](https://diydate-web.vercel.app/)** | Skill-based matching across mobile and web | `iOS · Android · web` |
+| | System | Engineering scope | Scale |
+| :---: | :--- | :--- | :--- |
+| <img src="https://hamza-ali-portfolio-xi.vercel.app/assets/icons/krush.webp" width="28" height="28" alt="Krush" /> | **[Krush](https://www.krushdating.co/)** | Real-time matching and chat over secure sockets | `4.4★ · 2,148 ratings` |
+| <img src="https://hamza-ali-portfolio-xi.vercel.app/assets/icons/ignite.webp" width="28" height="28" alt="Ignite" /> | **[Ignite](https://ignitetournaments.com/)** | Tournament platform with cash prizes in 70+ currencies | `100K+ installs` |
+| <img src="https://hamza-ali-portfolio-xi.vercel.app/assets/icons/eatn.webp" width="28" height="28" alt="Eatn" /> | **[Eatn](https://eatn.app/)** | Three-sided marketplace: diner, kitchen and rider clients | `iOS · Android · web` |
+| <img src="https://hamza-ali-portfolio-xi.vercel.app/assets/icons/funs.webp" width="28" height="28" alt="Funs.AI" /> | **[Funs.AI](https://funs.ai/)** | Social platform with AI chat and Web3 token rewards | `iOS · Android` |
+| <img src="https://hamza-ali-portfolio-xi.vercel.app/assets/icons/nextmatchup.webp" width="28" height="28" alt="Next Matchup" /> | **[Next Matchup](https://nextmatchup.com/)** | Matching and event platform for in-person meetups | `33 cities` |
+| <img src="https://hamza-ali-portfolio-xi.vercel.app/assets/icons/diydate.webp" width="28" height="28" alt="DIY Date" /> | **[DIY Date](https://diydate-web.vercel.app/)** | Skill-based matching across mobile and web | `iOS · Android · web` |
 
 ## Engineering focus
 
